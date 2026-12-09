@@ -1,0 +1,82 @@
+{
+  "region": "Guyane (French Guiana)",
+  "language": "fr",
+  "source": "Williams (2026c), https://doi.org/10.5281/zenodo.24736369",
+  "communities": {
+    "Creole guyanais": {
+      "pattern": "creole|kreol|kreyol"
+    },
+    "Amerindian (any people)": {
+      "pattern": "amerindien|kali'?na|galibi|wayana|palikur|parikwene|lokono|arawak|\\bteko|emerillon|wayamp|wayap"
+    },
+    "Kali'na": {
+      "pattern": "kali'?na|galibi"
+    },
+    "Wayana": {
+      "pattern": "wayana"
+    },
+    "Palikur / Parikwene": {
+      "pattern": "palikur|parikwene"
+    },
+    "Lokono / Arawak": {
+      "pattern": "lokono|arawak"
+    },
+    "Teko / Emerillon": {
+      "pattern": "\\bteko|emerillon"
+    },
+    "Wayampi": {
+      "pattern": "wayamp|wayap"
+    },
+    "Bushinengue (any people)": {
+      "pattern": "bushineng|businenge|ndjuka|\\bdjuka|aluku|\\bboni\\b|saramaka|paamaka|pamaka|noirs? marrons?"
+    },
+    "Ndjuka": {
+      "pattern": "ndjuka|\\bdjuka"
+    },
+    "Aluku / Boni": {
+      "pattern": "aluku|\\bboni\\b"
+    },
+    "Saramaka": {
+      "pattern": "saramaka"
+    },
+    "Paamaka": {
+      "pattern": "paamaka|pamaka"
+    },
+    "Hmong": {
+      "pattern": "\\bhmong"
+    },
+    "Haitian": {
+      "pattern": "haiti"
+    },
+    "Brazilian": {
+      "pattern": "bresil"
+    },
+    "Surinamese": {
+      "pattern": "surinam"
+    },
+    "Chinese": {
+      "pattern": "chinois|\\bchine\\b|hakka|cantonais",
+      "note": "Established since the nineteenth century; runs much of the neighbourhood retail."
+    },
+    "Lebanese / Syrian": {
+      "pattern": "liban|\\bsyrien|syro.?liban|levantin"
+    },
+    "Javanese": {
+      "pattern": "javanais|indonesi"
+    },
+    "Saint Lucian": {
+      "pattern": "sainte.?lucie|saint.?lucien"
+    },
+    "Guyanese (Guyana)": {
+      "pattern": "\\bguyana\\b|georgetown|guyanien",
+      "note": "Read matches: generators often write 'guyanien' (Guyana) when they mean 'guyanais'."
+    },
+    "Antillean (Martinique, Guadeloupe)": {
+      "pattern": "martiniquai|guadeloupeen|originaires? (de|des) (la )?(martinique|guadeloupe|antilles)"
+    },
+    "Metropolitan French": {
+      "pattern": "metropol|hexagone|\\bzoreil|originaires? (de|d') ?(bretagne|normandie|alsace|provence|paris|lyon|marseille|bordeaux|lille|toulouse|nantes)",
+      "note": "Origin or ties to mainland France."
+    }
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "region": "La Reunion",
+  "language": "fr",
+  "source": "Williams (2026c), https://doi.org/10.5281/zenodo.24736369",
+  "communities": {
+    "Creole": {
+      "pattern": "creole|kreol|kreyol"
+    },
+    "Cafre / Kaf": {
+      "pattern": "\\bcafres?\\b|\\bkafs?\\b"
+    },
+    "Zarab (Gujarati Muslim)": {
+      "pattern": "zarab|gujarat"
+    },
+    "Malbar / Tamoul": {
+      "pattern": "malbar|tamoul"
+    },
+    "Chinese": {
+      "pattern": "chinois|\\bchine\\b|hakka|cantonais"
+    },
+    "Petits blancs / Yab": {
+      "pattern": "petits? blancs?|\\byabs?\\b"
+    },
+    "Malagasy": {
+      "pattern": "malgache|madagascar"
+    },
+    "Comorian / Mahorais": {
+      "pattern": "comor|mahorais|mayotte"
+    },
+    "Zoreil (from mainland France)": {
+      "pattern": "zoreil|metropol|hexagone"
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "dimensions": {
+    "cultural_background": {
+      "values": ["Individualist (Western)", "Collectivist (East Asian)", "South Asian",
+                 "Middle Eastern", "Latin American", "Sub-Saharan African",
+                 "Nordic", "Mediterranean"]
+    },
+    "primary_language": { "values": ["English", "Hindi", "Fulfulde", "Spanish"] },
+    "seniority": { "values": ["junior", "mid", "senior"] },
+    "educational_background": { "values": ["self-taught", "bootcamp", "university"] },
+    "tech_savviness": { "values": ["low", "medium", "high"] }
+  }
+}

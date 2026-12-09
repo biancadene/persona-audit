@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "persona-audit"
+version = "0.1.0"
+description = "Check AI persona datasets for cultural labels and missing communities"
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Bianca Dené Williams" }]
+requires-python = ">=3.9"
+dependencies = []
+keywords = ["personas", "synthetic data", "bias", "LLM evaluation", "audit"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "License :: OSI Approved :: MIT License",
+  "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+
+[project.optional-dependencies]
+hf = ["datasets>=2.14"]
+test = ["pytest>=7"]
+
+[project.scripts]
+persona-audit = "personaaudit.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/biancadene/persona-audit"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+personaaudit = ["profiles/*.json"]

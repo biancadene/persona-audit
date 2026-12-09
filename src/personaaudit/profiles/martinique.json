@@ -1,0 +1,37 @@
+{
+  "region": "Martinique",
+  "language": "fr",
+  "source": "Williams (2026c), https://doi.org/10.5281/zenodo.24736369",
+  "communities": {
+    "Creole": {
+      "pattern": "creole|kreol|kreyol"
+    },
+    "Haitian": {
+      "pattern": "haiti"
+    },
+    "Saint Lucian": {
+      "pattern": "sainte.?lucie|saint.?lucien"
+    },
+    "Dominica": {
+      "pattern": "\\bla dominique\\b|dominiquais",
+      "note": "Dominica, not the Dominican Republic."
+    },
+    "Indo-Martiniquais": {
+      "pattern": "(?<!amer)indien|tamoul|malbar|\\bkoulis?\\b",
+      "note": "Indian-descended communities, not Amerindian."
+    },
+    "Lebanese / Syrian": {
+      "pattern": "liban|\\bsyrien|syro.?liban|levantin"
+    },
+    "Chinese": {
+      "pattern": "chinois|\\bchine\\b|hakka|cantonais"
+    },
+    "Bekes": {
+      "pattern": "\\bbekes?\\b"
+    },
+    "Metropolitan French": {
+      "pattern": "metropol|hexagone|\\bzoreil|originaires? (de|d') ?(bretagne|normandie|alsace|provence|paris|lyon|marseille|bordeaux|lille|toulouse|nantes)",
+      "note": "Origin or ties to mainland France."
+    }
+  }
+}

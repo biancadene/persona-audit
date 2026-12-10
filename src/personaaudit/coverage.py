@@ -83,8 +83,12 @@ def check_coverage(texts, profile):
             if not pat.search(t):
                 continue
             n_mention += 1
-            hit_sents = [s for s in sentences(t) if pat.search(s)] or [t]
-            background = all(BACKGROUND_MARKERS.search(s) for s in hit_sents)
+            ns, os_ = sentences(t), sentences(texts[i])
+            idx = [k for k, sent in enumerate(ns) if pat.search(sent)]
+            # Report the persona's own wording when the split lines up.
+            hit_sents = ([os_[k] for k in idx] if len(os_) == len(ns) else [ns[k] for k in idx]) or [texts[i]]
+            hit_norm = [ns[k] for k in idx] or [t]
+            background = all(BACKGROUND_MARKERS.search(s) for s in hit_norm)
             if not background:
                 n_present += 1
             matches.append({

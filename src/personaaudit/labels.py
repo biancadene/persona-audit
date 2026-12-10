@@ -78,6 +78,20 @@ SUGGESTION = (
     "persona is, keep it out of the text the model is prompted with."
 )
 
+LANGUAGE_SUGGESTION = ("Keep the language label out of behaviour-shaping prompt text "
+                       "unless the task is about language itself.")
+
+REASONS = {
+    "identity": "field name suggests a cultural, ethnic or national identity label",
+    "orientation": "values name a psychological orientation (e.g. collectivist/"
+                   "individualist), which conflates a trait with a place",
+    "broad_group": "values name broad cultural or regional groupings",
+    "nationality": "values name nationalities",
+    "language": "field holds a language label; native-language labels showed no "
+                "consistent effect on task confidence in Williams (2026a), but check "
+                "how it is rendered into prompts",
+}
+
 
 def _value_hits(values):
     hits = {"orientation": [], "broad_group": [], "nationality": []}
@@ -108,19 +122,13 @@ def check_fields(fields):
             # Language names ("English", "Spanish") are expected here.
             hits.pop("nationality", None)
         if _is_identity_field(name):
-            reasons.append("field name suggests a cultural, ethnic or national identity label")
-        if "orientation" in hits:
-            reasons.append("values name a psychological orientation (e.g. collectivist/"
-                           "individualist), which conflates a trait with a place")
-        if "broad_group" in hits:
-            reasons.append("values name broad cultural or regional groupings")
-        if "nationality" in hits:
-            reasons.append("values name nationalities")
+            reasons.append(REASONS["identity"])
+        for kind in ("orientation", "broad_group", "nationality"):
+            if kind in hits:
+                reasons.append(REASONS[kind])
         language_only = not reasons and _is_language_field(name)
         if language_only:
-            reasons.append("field holds a language label; native-language labels showed "
-                           "no consistent effect on task confidence in Williams (2026a), "
-                           "but check how it is rendered into prompts")
+            reasons.append(REASONS["language"])
         if not reasons:
             continue
         severity = "review" if language_only else "flag"
@@ -131,9 +139,7 @@ def check_fields(fields):
             "reasons": reasons,
             "labelled_values": labelled[:20],
             "n_values": len(set(values)),
-            "suggestion": SUGGESTION if severity == "flag" else
-                          "Keep the language label out of behaviour-shaping prompt text "
-                          "unless the task is about language itself.",
+            "suggestion": SUGGESTION if severity == "flag" else LANGUAGE_SUGGESTION,
         })
     findings.sort(key=lambda f: (f["severity"] != "flag", f["field"]))
     return findings

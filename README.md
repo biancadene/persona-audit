@@ -92,6 +92,16 @@ persona-audit coverage personas.jsonl --profile my_region.json --text bio
 
 Write the profile with people from the communities it lists. Who counts as a community, and what names they use, is theirs to say.
 
+## Web version
+
+`web/index.html` runs both checks in the browser, with nothing uploaded, for people who don't write code. It is one static file, so any static host serves it; on Vercel, import the repo and set the root directory to `web`.
+
+The page uses a JavaScript port of the checks (`web/engine.js`). Its patterns, word lists and region profiles are copied from the Python package when the page is built, and `tests/test_web_parity.py` checks that both give the same results. After changing anything in `src/personaaudit` or `examples/`, rebuild the page:
+
+```
+python web/build.py
+```
+
 ## Use from Python
 
 ```python

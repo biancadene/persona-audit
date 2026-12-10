@@ -16,5 +16,5 @@ _SENTENCE_END = re.compile(r"(?<=[.!?;])\s+")
 
 
 def sentences(text):
-    """Split normalized text into rough sentences."""
-    return [s for s in _SENTENCE_END.split(text) if s.strip()]
+    """Split text into rough sentences."""
+    return [s for s in _SENTENCE_END.split(str(text)) if s.strip()]
